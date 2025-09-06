@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:title="@string/wallpaper"
+        android:id="@+id/wallpaperItem"
+        android:icon="@drawable/wallpaper"/>
+
+    <item
+        android:title="@string/live_wallpaper"
+        android:id="@+id/liveWallpaperItem"
+        android:icon="@drawable/live_wallpapers"/>
+
+    <item
+        android:title="@string/widgets"
+        android:id="@+id/widgetsItem"
+        android:icon="@drawable/widgets"/>
+
+    <item
+        android:title="@string/themes"
+        android:id="@+id/themesItem"
+        android:icon="@drawable/theme"/>
+
+    <item
+        android:title="@string/ringtones"
+        android:id="@+id/ringtonesItem"
+        android:icon="@drawable/ringtones"/>
+
+
+</menu>

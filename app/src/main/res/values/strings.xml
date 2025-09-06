@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LiveWallpeperX-HD--4K</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="live_wallpaper">Live Wallpaper</string>
+    <string name="widgets">Widgets</string>
+    <string name="themes">Themes</string>
+    <string name="ringtones">Ringtones</string>
+</resources>

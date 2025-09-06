@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.ajssoftwares.livewallpeperx_hd__4k.HomeFragment"
+        android:label="Wallpapers"
+        tools:layout="@layout/fragment_home"/>
+    <fragment
+        android:id="@+id/liveWallpaperItem"
+        android:name="com.ajssoftwares.livewallpeperx_hd__4k.LiveWallpaperFragment"
+        android:label="Live Wallpapers"
+        tools:layout="@layout/fragment_live_wallpaper" />
+    <fragment
+        android:id="@+id/widgetsItem"
+        android:name="com.ajssoftwares.livewallpeperx_hd__4k.WidgetsFragment"
+        android:label="Widgets"
+        tools:layout="@layout/fragment_widgets" />
+    <fragment
+        android:id="@+id/themesItem"
+        android:name="com.ajssoftwares.livewallpeperx_hd__4k.ThemesFragment"
+        android:label="Themes"
+        tools:layout="@layout/fragment_themes" />
+    <fragment
+        android:id="@+id/ringtonesItem"
+        android:name="com.ajssoftwares.livewallpeperx_hd__4k.RingtonesFragment"
+        android:label="Ringtones"
+        tools:layout="@layout/fragment_ringtones" />
+
+</navigation>
